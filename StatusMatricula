@@ -1,7 +1,0 @@
-package T2POO;
-
-public enum StatusMatricula {
-    EM_CURSO, 
-    CONCLUIDO, 
-    TRANCADO
-}
